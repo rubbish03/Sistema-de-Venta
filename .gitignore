@@ -1,0 +1,13 @@
+.DS_Store
+*.log
+*.class
+
+# NetBeans/Java generated output
+Archivos fuente/build/
+Archivos fuente/dist/
+Archivos fuente/out/
+Archivos fuente/nbproject/private/
+
+# IntelliJ IDEA local files
+Archivos fuente/.idea/
+Archivos fuente/*.iml
